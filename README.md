@@ -1,1 +1,2 @@
 #Git praktyka
+linia A
