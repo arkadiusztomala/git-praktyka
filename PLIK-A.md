@@ -1,2 +1,2 @@
 Linia w pliku A
-Nowa linia w pliku A
+To jest wlasciwa linia w pliku A
