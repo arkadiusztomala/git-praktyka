@@ -1,0 +1,1 @@
+Linia w pliku A
