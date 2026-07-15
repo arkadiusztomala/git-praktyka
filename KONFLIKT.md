@@ -1,1 +1,1 @@
-wersja bazowa
+zmiana z gałęzi LEWEJ
