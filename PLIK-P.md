@@ -1,0 +1,1 @@
+linia w pliku P
