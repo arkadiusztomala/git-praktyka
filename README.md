@@ -1,7 +1,4 @@
 # Git praktyka
-linia A
-linia B
-## Commit changes
 
 ## O projekcie
 Repozytorium ćwiczeniowe do nauki Gita w ramach ścieżki DevOps.
