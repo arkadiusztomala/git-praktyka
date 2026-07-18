@@ -1,1 +1,0 @@
-Notatka: gałęzie to wskaźniki

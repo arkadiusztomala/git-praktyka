@@ -1,1 +1,0 @@
-Linia w Pliku B
